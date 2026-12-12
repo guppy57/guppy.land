@@ -26,12 +26,7 @@ const comingSoon = localFont({
       path: "../public/fonts/ComingSoon/ComingSoon-Regular.otf",
       weight: "400",
       style: "normal",
-    },
-    {
-      path: "../public/fonts/ComingSoon/ComingSoon-Regular.eot",
-      weight: "400",
-      style: "normal",
-    },
+    }
   ],
   variable: "--font-comingsoon",
 });

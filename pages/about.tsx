@@ -60,7 +60,7 @@ export default function About() {
       <Container className="pb-[6rem] sm:pb-[14rem] lg:pb-[18rem]">
         <div>
           <h1 className="text-5xl font-bold tracking-tight pt-12">
-            I&apos;m Armaan Gupta. I live in Washington, DC (prev Ames, IA) where I work on software at John Deere, build beautiful
+            I&apos;m Armaan Gupta. I live in Des Moines, IA (prev Ames, IA, DC) where I work on software at Chubb / Rain & Hail, build beautiful
             products for humans, and study theology.
           </h1>
           <div className="mt-8 text-3xl tracking-tight space-y-8 font-medium text-[#4B4B4A]">
@@ -97,7 +97,7 @@ export default function About() {
                 UIUC students.
               </p>
               <p>
-                Now, I've been blessed to continue to work at John Deere full-time at their Intelligent Solutions Group division. Outside of work, I design and build software, study philosophy and theology, and spend time with my lovely girlfriend and friends.
+                After almost four years working full-time at John Deere (Financial & Intelligent Solutions Group), I moved to Chubb Rain and Hail to help farmers obtain crop insurance quickly and efficiently. Outside of work, I design and build software, study philosophy and theology, smoke cigars, shoot film, and spend time with my lovely girlfriend and friends.
               </p>
               <p>
                 Life&apos;s good and I&apos;m excited to continue to build
