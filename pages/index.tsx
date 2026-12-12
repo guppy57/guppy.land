@@ -55,7 +55,7 @@ export default function Home({ kreations }: HomeProps) {
       <NextSeo title="Hi, I'm Guppy" description="Software engineer, designer, writer, and Christian apologist."/>
       <Navbar activeLink="home" />
       <ContainerWide className="pt-4 pb-[6rem] sm:pb-[14rem] lg:pb-[18rem] min-h-screen">
-        <h1 className={"text-5xl font-bold tracking-tight pt-6 pb-12"}>Hi 👋, my name is Armaan, I go by Guppy 🐟, and I love ❤️ to build.</h1>
+        <h1 className={"text-5xl font-bold tracking-tight pt-6 pb-12"}>Hi, my name is Armaan, I go by Guppy, and I love to build.</h1>
         <div className="flex items-center justify-end md:justify-between mb-2 sm:mb-6">
           <div className="space-x-4 hidden md:flex items-center justify-start flex-wrap">
             <span
