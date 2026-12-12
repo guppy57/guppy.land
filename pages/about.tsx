@@ -4,7 +4,6 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { NextSeo } from "next-seo";
 import { motion } from "framer-motion";
-import GuppyBadge from "@/components/GuppyBadge";
 import { cn } from "@/lib/utils";
 const guppyPhotos = [
   '/images/guppyPhotos/image1.jpg',
@@ -117,7 +116,6 @@ export default function About() {
           transition: { duration: 0.25 },
         }}
       >
-        <GuppyBadge />
       </motion.div>
     </div>
   );

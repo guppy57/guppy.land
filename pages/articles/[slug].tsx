@@ -10,7 +10,6 @@ import Navbar from "@/components/Navbar";
 import Container from "@/components/Container";
 import Link from "next/link";
 import Footer from "@/components/Footer";
-import GuppyBadge from "@/components/GuppyBadge";
 import { NextSeo } from "next-seo";
 import StatusBadge from "@/components/StatusBadge";
 import Head from "next/head";
@@ -140,7 +139,6 @@ export default function PostPage({
         </div>
       </Container>
       <Footer />
-      <GuppyBadge />
     </div>
   );
 }

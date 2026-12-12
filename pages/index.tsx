@@ -28,7 +28,6 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Hash } from "@phosphor-icons/react/dist/ssr";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import GuppyBadge from "@/components/GuppyBadge";
 import { GetStaticProps } from 'next';
 import { getKreationsFromFiles } from '@/lib/getKreationsFromFiles';
 
@@ -56,6 +55,7 @@ export default function Home({ kreations }: HomeProps) {
       <NextSeo title="Hi, I'm Guppy" description="Software engineer, designer, writer, and Christian apologist."/>
       <Navbar activeLink="home" />
       <ContainerWide className="pt-4 pb-[6rem] sm:pb-[14rem] lg:pb-[18rem] min-h-screen">
+        <h1 className={"text-5xl font-bold tracking-tight pt-6 pb-12"}>Hi 👋, my name is Armaan, I go by Guppy 🐟, and I love ❤️ to build.</h1>
         <div className="flex items-center justify-end md:justify-between mb-2 sm:mb-6">
           <div className="space-x-4 hidden md:flex items-center justify-start flex-wrap">
             <span
@@ -420,7 +420,6 @@ export default function Home({ kreations }: HomeProps) {
           transition: { duration: 0.25 },
         }}
       >
-        <GuppyBadge />
       </motion.div>
     </div>
   );

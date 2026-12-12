@@ -1,13 +1,14 @@
 ---
 id: 17c2bdf7-e0f5-4350-87fb-6c2580c1ce2c
-name: 'GitBar '
+name: 'GitBar'
 description: GitHub contributions count on your Mac menubar.
 email: hello@kreativeusa.com
 founding_year: 2024
-status: coming-soon
+status: completed
 tags:
   - desktop
   - utility
+url: https://github.com/guppy57/gitbar-mac
 created_at: '2024-10-09T15:32:47Z'
 updated_at: '2024-10-15T02:18:58Z'
 icon: 4ab011dbee64a28865dee7f0be41d7bde0362660-844x844.png

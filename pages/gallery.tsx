@@ -4,7 +4,6 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { NextSeo } from "next-seo";
 import { motion } from "framer-motion";
-import GuppyBadge from "@/components/GuppyBadge";
 import { GetStaticProps } from "next";
 import { readdir } from "fs/promises";
 import path from "path";
@@ -58,7 +57,6 @@ export default function Gallery({ images }: GalleryProps) {
           transition: { duration: 0.25 },
         }}
       >
-        <GuppyBadge />
       </motion.div>
     </div>
   );

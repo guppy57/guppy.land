@@ -1,9 +1,7 @@
 import Container from "../components/Container";
-import GuppyBadge from "@/components/GuppyBadge";
 import { NextSeo } from "next-seo";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import Image from "next/image";
 import { motion } from "framer-motion";
 
 export default function Custom404() {
@@ -33,7 +31,6 @@ export default function Custom404() {
           transition: { duration: 0.25 },
         }}
       >
-        <GuppyBadge />
       </motion.div>
     </div>
   );

@@ -9,7 +9,6 @@ import { PostPreview } from "@/types/posts";
 import Navbar from "@/components/Navbar";
 import ContainerWide from "@/components/ContainerWide";
 import Footer from "@/components/Footer";
-import GuppyBadge from "@/components/GuppyBadge";
 import { motion } from "framer-motion";
 import { NextSeo } from "next-seo";
 import articleTags from '@/lib/articleTags';
@@ -168,7 +167,6 @@ export default function Articles({
           transition: { duration: 0.25 },
         }}
       >
-        <GuppyBadge />
       </motion.div>
     </div>
   );
