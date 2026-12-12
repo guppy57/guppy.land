@@ -8,7 +8,7 @@ status: active
 tags:
   - service
   - organization
-url: https://kreativehorizon.com
+url: https://horizon.guppy.land
 created_at: '2024-09-24T01:51:12Z'
 updated_at: '2024-10-15T01:58:36Z'
 icon: b623949f7caeb5351ca0b146255c0dbdd95240a9-824x824.png

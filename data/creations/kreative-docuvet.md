@@ -8,7 +8,7 @@ status: inactive
 tags:
   - mobile
   - web
-url: https://kreativedocuvet.com
+url: https://docuvet.guppy.land
 created_at: '2024-09-22T23:25:45Z'
 updated_at: '2024-10-15T01:50:12Z'
 icon: 3dcd1159280a3efd136f4f2f16075b73f79985f6-824x824.png
